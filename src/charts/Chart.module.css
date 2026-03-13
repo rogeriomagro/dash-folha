@@ -1,0 +1,23 @@
+.wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.legendNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  color: var(--color-text-subtle);
+  margin-top: 4px;
+  padding-left: 4px;
+}
+
+.legendDot13 {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: #fbbf24;
+  flex-shrink: 0;
+}
